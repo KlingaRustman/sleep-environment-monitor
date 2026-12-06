@@ -100,6 +100,26 @@
         "tab": ""
     },
     {
+        "id": "e96ae0f61363b1bc",
+        "type": "serial-port",
+        "name": "",
+        "serialport": "/dev/tty.usbmodem11101",
+        "serialbaud": "9600",
+        "databits": 8,
+        "parity": "none",
+        "stopbits": 1,
+        "waitfor": "",
+        "dtr": "none",
+        "rts": "none",
+        "cts": "none",
+        "dsr": "none",
+        "newline": "\\n",
+        "bin": "false",
+        "out": "char",
+        "addchar": "",
+        "responsetimeout": 10000
+    },
+    {
         "id": "970627ce522fa5f0",
         "type": "inject",
         "z": "b408c646a915e8b4",
@@ -452,11 +472,48 @@
         ]
     },
     {
-        "id": "df0572495e0897ca",
+        "id": "c91799318392c0d0",
+        "type": "serial in",
+        "z": "b408c646a915e8b4",
+        "name": "Arduino UNO USB",
+        "serial": "e96ae0f61363b1bc",
+        "x": 150,
+        "y": 80,
+        "wires": [
+            [
+                "1618b89b0b1c5eaa"
+            ]
+        ]
+    },
+    {
+        "id": "1618b89b0b1c5eaa",
+        "type": "function",
+        "z": "b408c646a915e8b4",
+        "name": "Parse Light Reading",
+        "func": "const reading = msg.payload.trim();\n\nif (!/^\\d{1,4}$/.test(reading) || Number(reading) > 1023) \n{\n    return null;\n}\n\nmsg.payload = Number(reading);\nmsg.topic = \"Light\";\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 380,
+        "y": 60,
+        "wires": [
+            [
+                "d83f3341f5e64d9e",
+                "7f97438530ad7497",
+                "3d429684206f917f"
+            ]
+        ]
+    },
+    {
+        "id": "4cda05ea258665d7",
         "type": "global-config",
         "env": [],
         "modules": {
-            "@flowfuse/node-red-dashboard": "1.37.0"
+            "@flowfuse/node-red-dashboard": "1.37.0",
+            "node-red-node-serialport": "2.1.0"
         }
     }
 ]
