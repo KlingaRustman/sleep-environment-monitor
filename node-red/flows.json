@@ -103,7 +103,7 @@
         "id": "e96ae0f61363b1bc",
         "type": "serial-port",
         "name": "",
-        "serialport": "/dev/tty.usbmodem11101",
+        "serialport": "/dev/cu.usbmodem1101",
         "serialbaud": "9600",
         "databits": 8,
         "parity": "none",
@@ -506,14 +506,5 @@
                 "3d429684206f917f"
             ]
         ]
-    },
-    {
-        "id": "4cda05ea258665d7",
-        "type": "global-config",
-        "env": [],
-        "modules": {
-            "@flowfuse/node-red-dashboard": "1.37.0",
-            "node-red-node-serialport": "2.1.0"
-        }
     }
 ]
