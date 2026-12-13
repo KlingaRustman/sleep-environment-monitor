@@ -25,10 +25,10 @@ Throughout this project, I developed my understanding of electronic components, 
 
 I learned how to collect sensor measurements, process data and present information in a way that is understandable for the user. This was also my first time using Git and Terminal this extensively. I became more comfortable using commands and understood the importance of tracking changes throughout a project.
 
-I used ChatGPT to support my learning and development.However, I made sure that I understood the purpose of the code and why it was structured the way it was.
+I used ChatGPT to support my learning and development. However, I made sure that I understood the purpose of the code and why it was structured the way it was.
 
 ## 5. What I would improve in the future
 
-If I had more time, I would allow users to customise their preferred temperature, humidity and light thresholds directly through the dashboard. I would also like to store measurements in a database to compare environmental conditions across several nights.
+If I had more time, I would allow users to customise their preferred temperature, humidity and light thresholds directly through the dashboard. I would also like to store measurements in a database to compare environmental conditions across several nights. If I were to start this project again, I would spend more time learning how to write each function independently before integrating it into the complete system.
 
 Finally, I would create a physical enclosure for the components to make the monitor more practical and visually appealing for everyday use.

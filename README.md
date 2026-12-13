@@ -266,6 +266,7 @@ More detailed information about my testing, results and hardware connections can
 - [Wiring diagram](docs/images/wiring.png)
 - [Complete setup](docs/images/overview.jpeg)
 - [Close-up of the connections](docs/images/detail.jpeg)
+- [Personal reflection](docs/reflection.md)
 
 ## 10. Sources and use of AI
 
