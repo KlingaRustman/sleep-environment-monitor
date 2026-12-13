@@ -103,7 +103,7 @@
         "id": "e96ae0f61363b1bc",
         "type": "serial-port",
         "name": "",
-        "serialport": "/dev/cu.usbmodem1101",
+        "serialport": "/dev/cu.usbmodem11101",
         "serialbaud": "9600",
         "databits": 8,
         "parity": "none",
